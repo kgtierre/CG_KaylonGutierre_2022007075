@@ -1,47 +1,56 @@
-Algoritmos de Rasterização e Preenchimento de Formas
-Descrição do Projeto
-Este projeto implementa algoritmos fundamentais de computação gráfica para rasterização de primitivas geométricas e preenchimento de formas. O objetivo principal é demonstrar na prática como funcionam os métodos clássicos de geração e renderização de elementos gráficos em ambientes baseados em pixels.
+🖥️ Algoritmos de Rasterização e Preenchimento de Formas
 
-Funcionalidades
-Rasterização de Linhas
-Algoritmo de Bresenham para traçado eficiente de segmentos de reta
+Este projeto implementa algoritmos clássicos da Computação Gráfica para rasterização de primitivas geométricas e preenchimento de polígonos utilizando Python e Tkinter.
+O objetivo é demonstrar, de forma prática e visual, como funcionam os principais métodos usados em renderização de gráficos 2D baseados em pixels.
 
-Geração otimizada em grids de pixels
+📌 Funcionalidades
+🔷 Rasterização de Linhas
 
-Implementação com operações inteiras para máxima performance
+Implementação do Algoritmo de Bresenham
 
-Rasterização de Circunferências
-Algoritmo de Bresenham para círculos com alta precisão
+Conversão eficiente de segmentos de reta para pixels
 
-Geração simétrica em oito octantes
+Uso exclusivo de operações inteiras para melhor performance
 
-Desempenho otimizado sem uso de ponto flutuante
+🔵 Rasterização de Circunferências
 
-Preenchimento de Formas
-Algoritmo de Varredura (Scanline) para preenchimento interno de polígonos
+Bresenham Circle Algorithm
 
-Manipulação avançada de coordenadas e bordas
+Geração simétrica utilizando oito octantes
 
-Suporte a múltiplas formas geométricas
+Processo rápido e sem ponto flutuante
 
-Tecnologias Utilizadas
-Python - Linguagem principal para desenvolvimento dos algoritmos
+🔶 Preenchimento de Formas
 
-Tkinter - Biblioteca gráfica para visualização dos resultados
+Implementação do Algoritmo de Varredura (Scanline)
 
-Estruturas de Dados - Para manipulação eficiente de coordenadas e controle do preenchimento
+Preenchimento correto do interior de polígonos
 
-Math Library - Para cálculos geométricos e matemáticos
+Tratamento eficiente de bordas e coordenadas
 
-Como Executar
+🛠️ Tecnologias Utilizadas
+
+Python — linguagem principal
+
+Tkinter — interface gráfica para exibição dos resultados
+
+Estruturas de Dados — controle de bordas e listas de interseções
+
+Biblioteca Math — cálculos geométricos auxiliares
+
+▶️ Como Executar
 Pré-requisitos
-Python 3.6 ou superior instalado
 
-Biblioteca Tkinter (geralmente incluída na instalação padrão do Python)
+Python 3.6+
 
-Rodar os comandos 
+Tkinter (já incluído na instalação padrão do Python)
+
+Executar os algoritmos
 python .\preenchimento_formas.py
+
 python .\rasterizacao_circunferencia.py
+
 python .\rasterizacao_linhas.py
 
-para abrir a interface
+
+Ao rodar qualquer um dos arquivos, a interface gráfica será aberta automaticamente.
